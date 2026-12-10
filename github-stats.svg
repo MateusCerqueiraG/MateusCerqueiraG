@@ -8,9 +8,9 @@
 <line x1="420" y1="62" x2="420" y2="112" stroke="#1f4b5e" stroke-width="1"/>
 <line x1="630" y1="62" x2="630" y2="112" stroke="#1f4b5e" stroke-width="1"/>
 <g text-anchor="middle" font-family="'Segoe UI',Ubuntu,Helvetica,sans-serif">
-<text x="105" y="90" font-size="28" font-weight="800" fill="#7fe0f0">32</text>
+<text x="105" y="90" font-size="28" font-weight="800" fill="#7fe0f0">33</text>
 <text x="105" y="110" font-size="12" fill="#9fc0d6">Repositórios</text>
-<text x="315" y="90" font-size="28" font-weight="800" fill="#7fe0f0">16</text>
+<text x="315" y="90" font-size="28" font-weight="800" fill="#7fe0f0">17</text>
 <text x="315" y="110" font-size="12" fill="#9fc0d6">Projetos ativos</text>
 <text x="525" y="90" font-size="28" font-weight="800" fill="#7fe0f0">8</text>
 <text x="525" y="110" font-size="12" fill="#9fc0d6">Seguidores</text>
@@ -21,19 +21,19 @@
 <text x="40" y="152" font-family="'Segoe UI',Ubuntu,Helvetica,sans-serif" font-size="11.5" letter-spacing="3" fill="#6f93a8">LINGUAGENS MAIS USADAS</text>
 <clipPath id="barclip"><rect x="40" y="162" width="760" height="16" rx="8"/></clipPath>
 <g clip-path="url(#barclip)">
-<rect x="40.0" y="162" width="275.4" height="16" fill="#5fd0e6"/>
-<rect x="314.4" y="162" width="240.4" height="16" fill="#9fb8d4"/>
-<rect x="553.8" y="162" width="176.6" height="16" fill="#2aa7c4"/>
-<rect x="729.3" y="162" width="71.7" height="16" fill="#6fcf97"/>
+<rect x="40.0" y="162" width="258.8" height="16" fill="#5fd0e6"/>
+<rect x="297.8" y="162" width="225.6" height="16" fill="#9fb8d4"/>
+<rect x="522.4" y="162" width="165.9" height="16" fill="#2aa7c4"/>
+<rect x="687.3" y="162" width="113.7" height="16" fill="#6fcf97"/>
 </g>
 <g font-family="'Segoe UI',Ubuntu,Helvetica,sans-serif" font-size="12.5" fill="#b3cfe0">
 <circle cx="44" cy="198" r="4" fill="#5fd0e6"/>
-<text x="55" y="202">Python 36.1%</text>
+<text x="55" y="202">Python 31.1%</text>
 <circle cx="160" cy="198" r="4" fill="#9fb8d4"/>
-<text x="171" y="202">Java 31.5%</text>
+<text x="171" y="202">Java 27.1%</text>
 <circle cx="260" cy="198" r="4" fill="#2aa7c4"/>
-<text x="271" y="202">JavaScript 23.1%</text>
+<text x="271" y="202">JavaScript 19.9%</text>
 <circle cx="408" cy="198" r="4" fill="#6fcf97"/>
-<text x="419" y="202">Gherkin 9.3%</text>
+<text x="419" y="202">TypeScript 13.6%</text>
 </g>
 </svg>
